@@ -1,16 +1,21 @@
-## Hi there 👋
+# Jeronimo Carrasquilla
 
-<!--
-**EasySellES/EasySellES** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Student and builder from Cartagena de Indias, Colombia, working where AI, entrepreneurship and content meet.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[EasySell](https://github.com/EasySellES/EasySell)**: a technology venture that helps businesses and entrepreneurs improve sales performance through AI-powered tools, automation and modern customer acquisition strategies.
+- **[Mail-AI](https://github.com/EasySellES/Mail-AI)**: turns a goal described in a chat into high-impact HTML email templates, ready to send, removing the bottleneck between marketing and development.
+- **[Huellas en la Nieve](https://www.instagram.com/huellasenlanieve/)**: a Spanish-language channel of short animated videos about the lives of the saints, with 300K+ views.
+- **Curiox**: an educational content initiative on science, technology, innovation and curiosity, with over 25,000 views and 50 subscribers within its first 22 videos.
+
+## Background
+
+- Admitted to The Knowledge Society (TKS) with a 60% scholarship.
+- Selected three times for the largest Model United Nations conference on Colombia's Caribbean Coast.
+- Languages: Spanish (native), English (advanced), French (A1).
+
+## Links
+
+- Portfolio: [jeronimo-carrasquilla.netlify.app](https://jeronimo-carrasquilla.netlify.app)
+- Huellas en la Nieve on Instagram: [@huellasenlanieve](https://www.instagram.com/huellasenlanieve/)
